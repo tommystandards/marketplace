@@ -8,10 +8,10 @@ from marketplace.catalog import Catalog
 from marketplace.manifests import MANIFESTS, generate, pinned, stale
 from marketplace.pins import PinError
 
-RUST = "https://github.com/tjentic/rust-standards.git"
+RUST = "https://github.com/tommystandards/rust-standards.git"
 
 # The first match string of the "url or git-subdir source" manager in
-# tjentic/renovate-config default.json at fe3ced0, in Python's group syntax.
+# tommystandards/renovate-config default.json at fe3ced0, in Python's group syntax.
 # Its second string matches the same pairs with `sha` before `url`.
 RENOVATE = re.compile(
     r'"url":\s*"(?P<packageName>https://[^"]+)"[^{}]*?'
@@ -52,7 +52,7 @@ def renovate(path: Path, url: str, digest: str) -> None:
 def generated(project: Path, catalog: Catalog) -> Path:
     heads = {
         RUST: "a" * 40,
-        "https://github.com/tjentic/python-standards.git": "b" * 40,
+        "https://github.com/tommystandards/python-standards.git": "b" * 40,
     }
     generate(project, catalog, Resolver(heads))
     return project
@@ -76,12 +76,12 @@ def test_generate_keeps_recorded_pins_and_resolves_only_new_repositories(
             '[plugins.dev]\nrepository = "dev-standards"\n'
         )
     )
-    heads = Resolver({"https://github.com/tjentic/dev-standards.git": "d" * 40})
+    heads = Resolver({"https://github.com/tommystandards/dev-standards.git": "d" * 40})
 
     written = generate(generated, catalog, heads)
 
     assert written == [manifest.PATH for manifest in MANIFESTS]
-    assert heads.asked == ["https://github.com/tjentic/dev-standards.git"]
+    assert heads.asked == ["https://github.com/tommystandards/dev-standards.git"]
     assert pinned(generated, catalog) == {
         "rust-standards": "c" * 40,
         "dev-standards": "d" * 40,

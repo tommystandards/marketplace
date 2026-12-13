@@ -1,12 +1,12 @@
 # Add or change a plugin
 
-Every plugin the tjentic organization publishes has one table in
+Every plugin the tommystandards organization publishes has one table in
 [`plugins.toml`](../../plugins.toml). The two manifests are generated from it, so
 never edit them by hand.
 
 ```toml
 [plugins.rust]
-repository = "rust-standards"   # under github.com/tjentic
+repository = "rust-standards"   # under github.com/tommystandards
 path = "plugins/rust"           # the plugin's folder; leave out for the repository root
 match = ["Cargo.toml", "*.rs"]  # files that select it for a project
 

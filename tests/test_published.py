@@ -22,7 +22,7 @@ def store(tmp_path: Path, github: Path, monkeypatch: pytest.MonkeyPatch) -> Path
     """An empty object store whose fetches from GitHub reach the local publishers."""
     monkeypatch.setenv("GIT_CONFIG_COUNT", "1")
     monkeypatch.setenv("GIT_CONFIG_KEY_0", f"url.{github.as_uri()}/.insteadOf")
-    monkeypatch.setenv("GIT_CONFIG_VALUE_0", "https://github.com/tjentic/")
+    monkeypatch.setenv("GIT_CONFIG_VALUE_0", "https://github.com/tommystandards/")
     path = tmp_path / "store"
     path.mkdir()
     return path

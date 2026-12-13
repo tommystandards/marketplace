@@ -6,7 +6,7 @@ import pytest
 
 from marketplace.pins import PinError, head, recorded, require
 
-RUST = "https://github.com/tjentic/rust-standards.git"
+RUST = "https://github.com/tommystandards/rust-standards.git"
 
 
 def manifest(path: Path, *sources: dict[str, str]) -> Path:

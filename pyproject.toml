@@ -1,7 +1,7 @@
 [project]
 name = "marketplace"
 version = "0.1.0"
-description = "The one plugin marketplace for every tjentic standards repository."
+description = "The one plugin marketplace for every standards repository in the tommystandards organization."
 requires-python = ">=3.14"
 dependencies = [
     "pydantic>=2.14.4",
