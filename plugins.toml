@@ -1,4 +1,4 @@
-# Every plugin the tjentic organization publishes.
+# Every plugin the tommystandards organization publishes.
 #
 # `marketplace generate` writes the Claude Code and Codex manifests from this list.
 # The commit each repository is pinned to lives only in those manifests, where Renovate
@@ -11,7 +11,7 @@
 name = "tjentic"
 display-name = "TJentic"
 owner = "TJentic"
-description = "Every plugin the tjentic organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
+description = "Every plugin the tommystandards organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
 
 [plugins.agent]
 repository = "agent-standards"

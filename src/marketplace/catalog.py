@@ -18,7 +18,7 @@ from pydantic import (
 from marketplace.errors import MarketplaceError
 
 FILE = "plugins.toml"
-ORGANIZATION = "tjentic"
+ORGANIZATION = "tommystandards"
 
 type Name = Annotated[str, StringConstraints(pattern=r"^[a-z][a-z0-9-]*$")]
 type Text = Annotated[str, StringConstraints(min_length=1)]

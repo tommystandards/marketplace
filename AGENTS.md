@@ -1,6 +1,6 @@
 # marketplace
 
-The one plugin marketplace for every tjentic standards repository. Read the
+The one plugin marketplace for every standards repository in the tommystandards organization. Read the
 [README](README.md) for how the parts fit together.
 
 - [`plugins.toml`](plugins.toml) is the only file a person edits. Both manifests,

@@ -25,7 +25,7 @@ def test_read_accepts_the_committed_list(repository_root: Path) -> None:
 def test_source_pins_a_root_plugin_by_url(catalog: Catalog) -> None:
     assert catalog.plugins["rust"].source("a" * 40) == {
         "source": "url",
-        "url": "https://github.com/tjentic/rust-standards.git",
+        "url": "https://github.com/tommystandards/rust-standards.git",
         "sha": "a" * 40,
     }
 
@@ -33,7 +33,7 @@ def test_source_pins_a_root_plugin_by_url(catalog: Catalog) -> None:
 def test_source_pins_a_nested_plugin_by_subdirectory(catalog: Catalog) -> None:
     assert catalog.plugins["diesel"].source("a" * 40) == {
         "source": "git-subdir",
-        "url": "https://github.com/tjentic/rust-standards.git",
+        "url": "https://github.com/tommystandards/rust-standards.git",
         "path": "plugins/diesel",
         "sha": "a" * 40,
     }
