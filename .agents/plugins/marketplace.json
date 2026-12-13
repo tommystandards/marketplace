@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/agent-standards.git",
         "path": "plugins/agent",
-        "sha": "4893a647cbbbd7391f98a0c7072ae2f273266c2c"
+        "sha": "de4e65e448c53c3df8b88c4b137214be727ae252"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -24,7 +24,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/bash-standards.git",
         "path": "plugins/bash",
-        "sha": "3ecfb43ed1f4c3fb665c2dfd4f2a287750d4a1ad"
+        "sha": "cd25312235e5a146f7ba54068a482d9e2413a797"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/cpp-standards.git",
         "path": "plugins/cpp",
-        "sha": "704dfea8ef1670683f61db7068044fac463be1e8"
+        "sha": "41deb5b3548579bad05b9145dff3cdaa363dde24"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -52,7 +52,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dev-standards.git",
         "path": "plugins/dev",
-        "sha": "ed31a692a89c288ec0a5d3a073c3b1aba49409e0"
+        "sha": "d4a0c3eb8f8fab0c565080c78ef1889267161e38"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -66,7 +66,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/design-standards.git",
         "path": "plugins/design",
-        "sha": "882ff5f9a9b686cb1185dfc50bc064fabf1259c8"
+        "sha": "78566e2318cb682f6587da2ab563886805039d3e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -80,7 +80,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dotnet-standards.git",
         "path": "plugins/dotnet",
-        "sha": "808ef98f73491a6bbefa9ab96d8adabdbc1f1120"
+        "sha": "242976ca60039e529157e697c02f4507e7e39e08"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -94,7 +94,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/github-standards.git",
         "path": "plugins/github",
-        "sha": "653ae7664a4a32eafad6061ea08f4345e837b114"
+        "sha": "7ef629e966a15c7a640a5254962476a46e07b997"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -108,7 +108,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/github-standards.git",
         "path": "plugins/github-actions",
-        "sha": "653ae7664a4a32eafad6061ea08f4345e837b114"
+        "sha": "7ef629e966a15c7a640a5254962476a46e07b997"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/documentation-standards.git",
         "path": "plugins/documentation",
-        "sha": "2ce6a05431a2ad9d05da82d89261252e671425a4"
+        "sha": "d2a116b1eb25029cf67b35d1797045a940a3a5f9"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -136,7 +136,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/learning-standards.git",
         "path": "plugins/learning",
-        "sha": "ea91201db401e65620cec0aeffc1e185bb75c107"
+        "sha": "20f30a351fe7fec1e70be3c1493c5a89d08e1fc8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/personal-standards.git",
         "path": "plugins/personal",
-        "sha": "306f95d7f448b5d2e3d993d41ab60170abbf39df"
+        "sha": "1fccde67261cd7804719b3b3bca5b94d1f6ba952"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/work-standards.git",
         "path": "plugins/work",
-        "sha": "68b3921a320a31a160232a920ca3319e9279522c"
+        "sha": "32c13c8dcf4ff303ad79ef548fa9886fef3fea8d"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/python-standards.git",
         "path": "plugins/python",
-        "sha": "5d87b5a93d5a1cc91bb6cfb072b8d060fe39d308"
+        "sha": "21dd6016cc9f91ef37842b9f44c6bdb3cfd70a3c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -192,7 +192,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/rust",
-        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
+        "sha": "84337face9f563ef9d8e34fc4c7ae9ad2320b52c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -206,7 +206,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/diesel",
-        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
+        "sha": "84337face9f563ef9d8e34fc4c7ae9ad2320b52c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -220,7 +220,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/seaorm",
-        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
+        "sha": "84337face9f563ef9d8e34fc4c7ae9ad2320b52c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -234,7 +234,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/rust-standards.git",
         "path": "plugins/sqlx",
-        "sha": "d3bb9df4b927f8924e813894683574e7d16d5edb"
+        "sha": "84337face9f563ef9d8e34fc4c7ae9ad2320b52c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -248,7 +248,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dotnet-standards.git",
         "path": "plugins/efcore",
-        "sha": "808ef98f73491a6bbefa9ab96d8adabdbc1f1120"
+        "sha": "242976ca60039e529157e697c02f4507e7e39e08"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -262,7 +262,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dotnet-standards.git",
         "path": "plugins/aspnetcore",
-        "sha": "808ef98f73491a6bbefa9ab96d8adabdbc1f1120"
+        "sha": "242976ca60039e529157e697c02f4507e7e39e08"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -276,7 +276,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/dotnet-standards.git",
         "path": "plugins/aspire",
-        "sha": "808ef98f73491a6bbefa9ab96d8adabdbc1f1120"
+        "sha": "242976ca60039e529157e697c02f4507e7e39e08"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -290,7 +290,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/plugin-template.git",
         "path": "plugins/template",
-        "sha": "c93af70659c4f4d65852863942482768e4949d39"
+        "sha": "d7e7499ba7128ab2bf2bb5cbadd10628883d988a"
       },
       "policy": {
         "installation": "AVAILABLE",
