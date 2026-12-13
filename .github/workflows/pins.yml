@@ -1,0 +1,43 @@
+name: Pins
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pins
+  cancel-in-progress: true
+
+jobs:
+  moving:
+    name: Every pin is moving
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fail when a publisher's head has gone unpinned for 12 hours
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          manifest=.claude-plugin/marketplace.json
+          pins=$(jq -r '.plugins[].source | "\(.url) \(.sha)"' "$manifest" | sort -u)
+          limit=$(date -d '12 hours ago' +%s)
+          stuck=0
+          while read -r url sha; do
+            repository=${url#https://github.com/}
+            repository=${repository%.git}
+            commit=$(gh api "repos/$repository/commits/HEAD" --jq '.sha + " " + .commit.committer.date')
+            read -r head merged <<< "$commit"
+            if [[ $head != "$sha" ]] && (( $(date -d "$merged" +%s) < limit )); then
+              echo "::error file=$manifest::$repository has been unpinned since $merged. Check the Renovate app and its ruleset bypass."
+              stuck=1
+            fi
+          done <<< "$pins"
+          exit "$stuck"
