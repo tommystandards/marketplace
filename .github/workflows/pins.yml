@@ -35,7 +35,12 @@ jobs:
               const [owner, repo] = new URL(url).pathname.slice(1).replace(/\.git$/, '').split('/')
               try {
                 const { data } = await github.rest.repos.compareCommitsWithBasehead({ owner, repo, basehead: `${sha}...HEAD` })
-                if (data.ahead_by === 0) continue
+                if (data.status === 'identical') continue
+                if (data.status !== 'ahead') {
+                  core.error(`${owner}/${repo} pins a commit its default branch no longer holds.`, { file })
+                  stuck = true
+                  continue
+                }
                 // Follow first parents from the head, to time the oldest merge the pin lacks
                 // and not a commit written earlier on its branch.
                 const commits = new Map(data.commits.map((commit) => [commit.sha, commit]))
