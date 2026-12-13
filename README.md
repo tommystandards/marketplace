@@ -11,6 +11,7 @@ flowchart TB
         CI[CI checks]:::inside -->|3 compares| Manifests
     end
     Renovate[Mend Renovate]:::outside -->|4 moves each pin| Manifests
+    Alarm[Pins workflow]:::inside -->|8 reads each head| Publishers
     CI -->|5 fetches each pinned commit| Publishers[Publisher repositories]:::outside
     Clients[Claude Code and Codex]:::outside -->|6 read| Manifests
     Clients -->|7 install the pinned plugin| Publishers
@@ -27,6 +28,7 @@ flowchart TB
 | 5 | `marketplace verify` fetches each pinned commit and fails if it doesn't publish the plugin under the listed name. |
 | 6 | Claude Code and Codex read the manifest written for them. |
 | 7 | Each client installs a plugin from its publisher at the pinned commit. |
+| 8 | Every six hours the [Pins workflow](.github/workflows/pins.yml) fails when a publisher's change has been unpinned for 12 hours. |
 
 ## Install a plugin
 

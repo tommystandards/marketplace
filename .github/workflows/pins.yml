@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pins
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -21,23 +21,35 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Fail when a publisher's head has gone unpinned for 12 hours
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          manifest=.claude-plugin/marketplace.json
-          pins=$(jq -r '.plugins[].source | "\(.url) \(.sha)"' "$manifest" | sort -u)
-          limit=$(date -d '12 hours ago' +%s)
-          stuck=0
-          while read -r url sha; do
-            repository=${url#https://github.com/}
-            repository=${repository%.git}
-            commit=$(gh api "repos/$repository/commits/HEAD" --jq '.sha + " " + .commit.committer.date')
-            read -r head merged <<< "$commit"
-            if [[ $head != "$sha" ]] && (( $(date -d "$merged" +%s) < limit )); then
-              echo "::error file=$manifest::$repository has been unpinned since $merged. Check the Renovate app and its ruleset bypass."
-              stuck=1
-            fi
-          done <<< "$pins"
-          exit "$stuck"
+      - name: Fail when a publisher's change has gone unpinned for 12 hours
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const fs = require('fs')
+            const file = '.claude-plugin/marketplace.json'
+            const { plugins } = JSON.parse(fs.readFileSync(file, 'utf8'))
+            const pins = new Map(plugins.map(({ source }) => [source.url, source.sha]))
+            const limit = Date.now() - 12 * 60 * 60 * 1000
+            let stuck = false
+            for (const [url, sha] of pins) {
+              const [owner, repo] = new URL(url).pathname.slice(1).replace(/\.git$/, '').split('/')
+              try {
+                const { data } = await github.rest.repos.compareCommitsWithBasehead({ owner, repo, basehead: `${sha}...HEAD` })
+                if (data.ahead_by === 0) continue
+                // Follow first parents from the head, to time the oldest merge the pin lacks
+                // and not a commit written earlier on its branch.
+                const commits = new Map(data.commits.map((commit) => [commit.sha, commit]))
+                let oldest = data.commits.at(-1)
+                while (commits.has(oldest.parents[0]?.sha)) oldest = commits.get(oldest.parents[0].sha)
+                const since = oldest.commit.committer.date
+                // More commits than one page holds is stuck whatever their age.
+                if (data.ahead_by > data.commits.length || Date.parse(since) < limit) {
+                  core.error(`${owner}/${repo} has changes unpinned since ${since}. Check the Renovate app, its ruleset bypass and its open pin pull request.`, { file })
+                  stuck = true
+                }
+              } catch (error) {
+                core.error(`${owner}/${repo}: ${error.message}`, { file })
+                stuck = true
+              }
+            }
+            if (stuck) core.setFailed('A publisher pin is stuck')
