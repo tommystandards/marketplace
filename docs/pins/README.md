@@ -26,17 +26,3 @@ Every plugin from one repository shares its pin: `rust`, `diesel`, `seaorm` and
 `sqlx` all install the same `rust-standards` commit. `marketplace check` fails if
 the two manifests, or two plugins from one repository, disagree, and if a manifest
 no longer matches the list.
-
-## What keeps pins moving
-
-A repository transfer or a new organization drops both of these, and pins then
-stop without an error.
-
-| Needed | Where |
-| --- | --- |
-| The Renovate app installed | The organization that owns the marketplace and its publishers |
-| Renovate as a bypass actor for pull requests | The marketplace's `main` ruleset, so a plugin pin pull request merges without `tj review`. A publisher's ruleset matters only for its own pin pull requests |
-
-The [Pins workflow](../../.github/workflows/pins.yml) fails when a publisher's
-change has been unpinned for 12 hours. A pin pull request with a failing check
-holds a pin back too.
