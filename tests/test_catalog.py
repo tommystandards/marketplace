@@ -10,13 +10,13 @@ def test_read_keeps_listed_order_and_selection_rules(catalog: Catalog) -> None:
     assert list(catalog.plugins) == ["rust", "diesel", "python"]
     assert catalog.plugins["rust"].match == ("Cargo.toml", "*.rs")
     assert catalog.plugins["diesel"].dependencies == ("rust",)
-    assert catalog.repositories == ["python-standards", "rust-standards"]
+    assert catalog.repositories == ["python", "rust"]
 
 
 def test_read_accepts_the_committed_list(repository_root: Path) -> None:
     catalog = Catalog.read(repository_root / FILE)
 
-    assert catalog.name == "tjentic"
+    assert catalog.name == "tommystandards"
     assert {"agent", "python", "rust", "diesel", "learning", "template"} <= set(
         catalog.plugins
     )
@@ -25,7 +25,7 @@ def test_read_accepts_the_committed_list(repository_root: Path) -> None:
 def test_source_pins_a_root_plugin_by_url(catalog: Catalog) -> None:
     assert catalog.plugins["rust"].source("a" * 40) == {
         "source": "url",
-        "url": "https://github.com/tommystandards/rust-standards.git",
+        "url": "https://github.com/tommystandards/rust.git",
         "sha": "a" * 40,
     }
 
@@ -33,7 +33,7 @@ def test_source_pins_a_root_plugin_by_url(catalog: Catalog) -> None:
 def test_source_pins_a_nested_plugin_by_subdirectory(catalog: Catalog) -> None:
     assert catalog.plugins["diesel"].source("a" * 40) == {
         "source": "git-subdir",
-        "url": "https://github.com/tommystandards/rust-standards.git",
+        "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/diesel",
         "sha": "a" * 40,
     }

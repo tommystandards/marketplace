@@ -3,14 +3,14 @@ import json
 from marketplace.catalog import Catalog
 from marketplace.hosts import claude
 
-PINS = {"rust-standards": "a" * 40, "python-standards": "b" * 40}
+PINS = {"rust": "a" * 40, "python": "b" * 40}
 
 
 def test_render_names_the_marketplace_and_its_owner(catalog: Catalog) -> None:
     manifest = json.loads(claude.render(catalog, PINS))
 
-    assert manifest["name"] == "tjentic"
-    assert manifest["owner"] == {"name": "TJentic"}
+    assert manifest["name"] == "tommystandards"
+    assert manifest["owner"] == {"name": "tommystandards"}
     assert manifest["description"] == "Fixture"
 
 

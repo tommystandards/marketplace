@@ -10,7 +10,7 @@ The one plugin marketplace for every standards repository in the tommystandards 
 - Never change a pin by hand. Renovate moves each repository's commit in both
   manifests when its publisher merges. [How pins move](docs/pins/README.md)
 - The command is a Python package (`src/marketplace/`) that follows the selected
-  python-standards conventions. Use Python 3.14 and uv.
+  tommystandards/python conventions. Use Python 3.14 and uv.
 
 [CI](.github/workflows/ci.yml) runs the checks on each pull request. It doesn't run `claude plugin validate .`, which needs the Claude Code CLI: run that locally before a pull request leaves draft.
 

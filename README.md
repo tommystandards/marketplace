@@ -1,7 +1,7 @@
 # marketplace
 
 The one plugin marketplace for every standards repository in the tommystandards organization: install any of
-its plugins as `<plugin>@tjentic`, at the commit this repository pins.
+its plugins as `<plugin>@tommystandards`, at the commit this repository pins.
 
 ```mermaid
 flowchart TB
@@ -34,16 +34,29 @@ Add the marketplace once, then install the plugins you need by name.
 
 ```sh
 claude plugin marketplace add tommystandards/marketplace
-claude plugin install rust@tjentic
+claude plugin install rust@tommystandards
 ```
 
 ```sh
 codex plugin marketplace add tommystandards/marketplace
-codex plugin add rust@tjentic
+codex plugin add rust@tommystandards
 ```
 
-Claude Code also installs the plugins a plugin needs, so `diesel@tjentic` brings
-`rust@tjentic`. Codex does not: add each one yourself.
+Claude Code also installs the plugins a plugin needs, so `diesel@tommystandards` brings
+`rust@tommystandards`. Codex does not: add each one yourself.
+
+## Move from the `tjentic` name
+
+The marketplace was named `tjentic` until 19 December 2026, so a setup made before
+then names plugins `<plugin>@tjentic`, which no longer resolve.
+
+- **A project's settings:** in the project, run
+  `uv tool run --from git+https://github.com/tommystandards/plugin-template.git repo-standards apply .`,
+  which renames the declaration and the entries in both clients' settings.
+- **Claude Code, your profile:** `claude plugin marketplace remove tjentic --scope user`,
+  which uninstalls its plugins, then add this marketplace and install them again.
+- **Codex:** `codex plugin marketplace remove tjentic`, then add this marketplace and
+  the plugins again, and rename any `[plugins."<name>@tjentic"]` table you wrote.
 
 [Add or change a plugin](docs/add-a-plugin/README.md) ·
 [How pins move](docs/pins/README.md)
