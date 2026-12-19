@@ -30,7 +30,7 @@ def test_check_names_each_stale_manifest_and_the_fix(
 ) -> None:
     generate(project, catalog, lambda url: "a" * 40)
     with (project / FILE).open("a", encoding="utf-8") as plugins:
-        plugins.write('[plugins.sqlx]\nrepository = "rust-standards"\n')
+        plugins.write('[plugins.sqlx]\nrepository = "rust"\n')
 
     assert run(monkeypatch, "--root", str(project), "check") == 1
     assert capsys.readouterr().err.splitlines() == [

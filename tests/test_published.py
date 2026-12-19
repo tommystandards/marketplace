@@ -32,8 +32,8 @@ def test_problems_accepts_commits_that_publish_every_listed_plugin(
     catalog: Catalog, publish: Publish, store: Path
 ) -> None:
     pins = {
-        "rust-standards": publish("rust-standards", RUST),
-        "python-standards": publish("python-standards", PYTHON),
+        "rust": publish("rust", RUST),
+        "python": publish("python", PYTHON),
     }
 
     assert problems(catalog, pins, store) == []
@@ -43,10 +43,10 @@ def test_problems_reads_the_pinned_commit_not_the_head(
     catalog: Catalog, publish: Publish, store: Path
 ) -> None:
     pins = {
-        "rust-standards": publish("rust-standards", RUST),
-        "python-standards": publish("python-standards", PYTHON),
+        "rust": publish("rust", RUST),
+        "python": publish("python", PYTHON),
     }
-    publish("rust-standards", {".claude-plugin/plugin.json": "{}"})
+    publish("rust", {".claude-plugin/plugin.json": "{}"})
 
     assert problems(catalog, pins, store) == []
 
@@ -56,16 +56,15 @@ def test_problems_reads_the_pinned_commit_not_the_head(
     [
         (
             {"plugins/diesel/.claude-plugin/plugin.json": '{"name": "orm"}'},
-            "diesel: rust-standards {pin}:plugins/diesel/.claude-plugin/plugin.json "
-            "names orm",
+            "diesel: rust {pin}:plugins/diesel/.claude-plugin/plugin.json names orm",
         ),
         (
             {".codex-plugin/plugin.json": '{"name": "rusty"}'},
-            "rust: rust-standards {pin}:.codex-plugin/plugin.json names rusty",
+            "rust: rust {pin}:.codex-plugin/plugin.json names rusty",
         ),
         (
             {".claude-plugin/plugin.json": "{}"},
-            "rust: rust-standards {pin}:.claude-plugin/plugin.json is invalid",
+            "rust: rust {pin}:.claude-plugin/plugin.json is invalid",
         ),
     ],
 )
@@ -76,10 +75,10 @@ def test_problems_reports_a_plugin_published_under_another_name(
     changed: dict[str, str],
     problem: str,
 ) -> None:
-    pin = publish("rust-standards", RUST | changed)
+    pin = publish("rust", RUST | changed)
     pins = {
-        "rust-standards": pin,
-        "python-standards": publish("python-standards", PYTHON),
+        "rust": pin,
+        "python": publish("python", PYTHON),
     }
 
     assert problems(catalog, pins, store) == [problem.format(pin=pin)]
@@ -89,13 +88,12 @@ def test_problems_reports_a_plugin_missing_from_its_commit(
     catalog: Catalog, publish: Publish, store: Path
 ) -> None:
     pins = {
-        "rust-standards": publish("rust-standards", RUST),
-        "python-standards": publish("python-standards", {"README.md": "Moved"}),
+        "rust": publish("rust", RUST),
+        "python": publish("python", {"README.md": "Moved"}),
     }
 
     assert problems(catalog, pins, store) == [
-        f"python: python-standards has no {pins['python-standards']}:"
-        ".claude-plugin/plugin.json"
+        f"python: python has no {pins['python']}:.claude-plugin/plugin.json"
     ]
 
 
@@ -108,8 +106,8 @@ def test_problems_starts_no_maintenance_between_fetches(
 ) -> None:
     """Background maintenance rewrites `shallow` while a later fetch relies on it."""
     pins = {
-        "rust-standards": publish("rust-standards", RUST),
-        "python-standards": publish("python-standards", PYTHON),
+        "rust": publish("rust", RUST),
+        "python": publish("python", PYTHON),
     }
     trace = tmp_path / "trace"
     monkeypatch.setenv("GIT_TRACE2_EVENT", str(trace))
@@ -125,10 +123,10 @@ def test_problems_starts_no_maintenance_between_fetches(
 def test_problems_reports_a_commit_it_cannot_fetch(
     catalog: Catalog, publish: Publish, store: Path
 ) -> None:
-    publish("python-standards", PYTHON)
+    publish("python", PYTHON)
     pins = {
-        "rust-standards": publish("rust-standards", RUST),
-        "python-standards": "f" * 40,
+        "rust": publish("rust", RUST),
+        "python": "f" * 40,
     }
 
     with pytest.raises(PublishedError, match="git fetch failed"):

@@ -6,7 +6,7 @@ written only in the two manifests, once in each plugin's `source.sha`:
 ```json
 "source": {
   "source": "git-subdir",
-  "url": "https://github.com/tommystandards/rust-standards.git",
+  "url": "https://github.com/tommystandards/rust.git",
   "path": "plugins/diesel",
   "sha": "00f3f869050ab2ef7b9d2cc387086f7db38578c5"
 }
@@ -23,6 +23,6 @@ publisher merge changes only the files Renovate already updates.
 | CI passes | Renovate merges the pull request. |
 
 Every plugin from one repository shares its pin: `rust`, `diesel`, `seaorm` and
-`sqlx` all install the same `rust-standards` commit. `marketplace check` fails if
+`sqlx` all install the same `tommystandards/rust` commit. `marketplace check` fails if
 the two manifests, or two plugins from one repository, disagree, and if a manifest
 no longer matches the list.

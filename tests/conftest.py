@@ -9,24 +9,24 @@ from marketplace.catalog import FILE, Catalog
 type WriteList = Callable[[str], Path]
 
 HEADER = """
-name = "tjentic"
-display-name = "TJentic"
-owner = "TJentic"
+name = "tommystandards"
+display-name = "tommystandards"
+owner = "tommystandards"
 description = "Fixture"
 """
 
 PLUGINS = """
 [plugins.rust]
-repository = "rust-standards"
+repository = "rust"
 match = ["Cargo.toml", "*.rs"]
 
 [plugins.diesel]
-repository = "rust-standards"
+repository = "rust"
 path = "plugins/diesel"
 dependencies = ["rust"]
 
 [plugins.python]
-repository = "python-standards"
+repository = "python"
 """
 
 
