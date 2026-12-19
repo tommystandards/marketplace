@@ -6,7 +6,7 @@ never edit them by hand.
 
 ```toml
 [plugins.rust]
-repository = "rust"   # under github.com/tommystandards
+repository = "rust"             # under github.com/tommystandards
 path = "plugins/rust"           # the plugin's folder; leave out for the repository root
 match = ["Cargo.toml", "*.rs"]  # files that select it for a project
 

@@ -45,5 +45,18 @@ codex plugin add rust@tommystandards
 Claude Code also installs the plugins a plugin needs, so `diesel@tommystandards` brings
 `rust@tommystandards`. Codex does not: add each one yourself.
 
+## Move from the `tjentic` name
+
+The marketplace was named `tjentic` until 19 December 2026, so a setup made before
+then names plugins `<plugin>@tjentic`, which no longer resolve.
+
+- **A project's settings:** in the project, run
+  `uv tool run --from git+https://github.com/tommystandards/plugin-template.git repo-standards apply .`,
+  which renames the declaration and the entries in both clients' settings.
+- **Claude Code, your profile:** `claude plugin marketplace remove tjentic --scope user`,
+  which uninstalls its plugins, then add this marketplace and install them again.
+- **Codex:** `codex plugin marketplace remove tjentic`, then add this marketplace and
+  the plugins again, and rename any `[plugins."<name>@tjentic"]` table you wrote.
+
 [Add or change a plugin](docs/add-a-plugin/README.md) ·
 [How pins move](docs/pins/README.md)
