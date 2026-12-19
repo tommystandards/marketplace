@@ -3,14 +3,14 @@ import json
 from marketplace.catalog import Catalog
 from marketplace.hosts import codex
 
-PINS = {"rust-standards": "a" * 40, "python-standards": "b" * 40}
+PINS = {"rust": "a" * 40, "python": "b" * 40}
 
 
 def test_render_offers_each_plugin_without_installing_it(catalog: Catalog) -> None:
     manifest = json.loads(codex.render(catalog, PINS))
 
-    assert manifest["name"] == "tjentic"
-    assert manifest["interface"] == {"displayName": "TJentic"}
+    assert manifest["name"] == "tommystandards"
+    assert manifest["interface"] == {"displayName": "tommystandards"}
     assert manifest["plugins"][2] == {
         "name": "python",
         "source": catalog.plugins["python"].source("b" * 40),

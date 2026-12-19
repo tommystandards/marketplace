@@ -1,4 +1,4 @@
-"""Generate and check the tjentic plugin marketplace from its plugin list."""
+"""Generate and check the tommystandards plugin marketplace from its plugin list."""
 
 import argparse
 import sys

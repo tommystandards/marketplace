@@ -1,7 +1,7 @@
 # marketplace
 
 The one plugin marketplace for every standards repository in the tommystandards organization: install any of
-its plugins as `<plugin>@tjentic`, at the commit this repository pins.
+its plugins as `<plugin>@tommystandards`, at the commit this repository pins.
 
 ```mermaid
 flowchart TB
@@ -34,16 +34,16 @@ Add the marketplace once, then install the plugins you need by name.
 
 ```sh
 claude plugin marketplace add tommystandards/marketplace
-claude plugin install rust@tjentic
+claude plugin install rust@tommystandards
 ```
 
 ```sh
 codex plugin marketplace add tommystandards/marketplace
-codex plugin add rust@tjentic
+codex plugin add rust@tommystandards
 ```
 
-Claude Code also installs the plugins a plugin needs, so `diesel@tjentic` brings
-`rust@tjentic`. Codex does not: add each one yourself.
+Claude Code also installs the plugins a plugin needs, so `diesel@tommystandards` brings
+`rust@tommystandards`. Codex does not: add each one yourself.
 
 [Add or change a plugin](docs/add-a-plugin/README.md) ·
 [How pins move](docs/pins/README.md)
