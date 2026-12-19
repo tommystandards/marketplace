@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation-standards.git",
         "path": "plugins/documentation",
-        "sha": "2dadd6b1327531e5f94335ca03aaf084b3543594"
+        "sha": "7277f207100284ddc38cc8f61a60aacf97195b11"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -136,7 +136,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning-standards.git",
         "path": "plugins/learning",
-        "sha": "f15f65637632c0e51986c96eed6abc6b67bb71cd"
+        "sha": "13e37e67731f56bd7c9adc2f13b60477a47991a8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -192,7 +192,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust-standards.git",
         "path": "plugins/rust",
-        "sha": "ad68a04e06638eafb265bd341df96ffc0d1336c5"
+        "sha": "7d0b6a54fca43538be5062ba12bbbf624e1a0102"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -206,7 +206,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust-standards.git",
         "path": "plugins/diesel",
-        "sha": "ad68a04e06638eafb265bd341df96ffc0d1336c5"
+        "sha": "7d0b6a54fca43538be5062ba12bbbf624e1a0102"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -220,7 +220,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust-standards.git",
         "path": "plugins/seaorm",
-        "sha": "ad68a04e06638eafb265bd341df96ffc0d1336c5"
+        "sha": "7d0b6a54fca43538be5062ba12bbbf624e1a0102"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -234,7 +234,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust-standards.git",
         "path": "plugins/sqlx",
-        "sha": "ad68a04e06638eafb265bd341df96ffc0d1336c5"
+        "sha": "7d0b6a54fca43538be5062ba12bbbf624e1a0102"
       },
       "policy": {
         "installation": "AVAILABLE",
