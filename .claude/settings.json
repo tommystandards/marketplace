@@ -5,12 +5,6 @@
         "source": "github",
         "repo": "tommystandards/marketplace"
       }
-    },
-    "tjentic": {
-      "source": {
-        "source": "github",
-        "repo": "tommystandards/marketplace"
-      }
     }
   },
   "enabledPlugins": {
@@ -18,11 +12,6 @@
     "python@tommystandards": true,
     "github-actions@tommystandards": true,
     "personal@tommystandards": true,
-    "design@tommystandards": true,
-    "documentation@tjentic": true,
-    "python@tjentic": true,
-    "github-actions@tjentic": true,
-    "personal@tjentic": true,
-    "design@tjentic": true
+    "design@tommystandards": true
   }
 }

@@ -16,22 +16,3 @@ enabled = true
 
 [plugins."design@tommystandards"]
 enabled = true
-
-[marketplaces.tjentic]
-source_type = "git"
-source = "https://github.com/tommystandards/marketplace.git"
-
-[plugins."documentation@tjentic"]
-enabled = true
-
-[plugins."python@tjentic"]
-enabled = true
-
-[plugins."github-actions@tjentic"]
-enabled = true
-
-[plugins."personal@tjentic"]
-enabled = true
-
-[plugins."design@tjentic"]
-enabled = true
