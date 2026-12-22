@@ -66,7 +66,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/design.git",
         "path": "plugins/design",
-        "sha": "0bfbbeb57cc4105e0187fa9240cd157c45c9845f"
+        "sha": "be0c0ba7f9c435e613b65051f4f93ce1d020a062"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "accee2e749bea04df05bafc9270013170859c1ba"
+        "sha": "d29b51b0185cb2a6fd27c5269a365726340656e4"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -290,7 +290,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "2a374a9dd66c8019858bc3642c2be35ea295bc28"
+        "sha": "ec5442d937c02d3d8427907f2055e8c7c070266d"
       },
       "policy": {
         "installation": "AVAILABLE",
