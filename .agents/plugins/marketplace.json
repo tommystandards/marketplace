@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/python.git",
         "path": "plugins/python",
-        "sha": "b27add41ddf30cec188ae7e67b84e80afeb8876d"
+        "sha": "e2699b38babef98f27695b9c3fbccbe14a15af46"
       },
       "policy": {
         "installation": "AVAILABLE",
