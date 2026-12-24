@@ -52,7 +52,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "d365cd25d5f640e72af2fe1f717584cc81094491"
+        "sha": "606ccf19b3239ad2a27d606a829d9413aec8d4df"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -136,7 +136,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "fdb37c6481777b6401bd6c20df72b5bb9d012e17"
+        "sha": "36d16f770fcf7b62b609261c758d293bbe200f0f"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -304,7 +304,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/standards.git",
         "path": "plugins/tjentic",
-        "sha": "23095ba42ea9de3eef75f91d9033ddabf516eca3"
+        "sha": "d9fbe51939f5fcbaa963ca30557d74eb80095be2"
       },
       "policy": {
         "installation": "AVAILABLE",
