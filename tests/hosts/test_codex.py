@@ -1,9 +1,12 @@
 import json
 
-from marketplace.catalog import Catalog
+from marketplace.catalog import Catalog, Owner, Repository
 from marketplace.hosts import codex
 
-PINS = {"rust": "a" * 40, "python": "b" * 40}
+PINS = {
+    Repository(Owner.TOMMYSTANDARDS, "rust"): "a" * 40,
+    Repository(Owner.TOMMYSTANDARDS, "python"): "b" * 40,
+}
 
 
 def test_render_offers_each_plugin_without_installing_it(catalog: Catalog) -> None:

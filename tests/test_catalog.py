@@ -3,14 +3,17 @@ from pathlib import Path
 
 import pytest
 
-from marketplace.catalog import FILE, Catalog, CatalogError
+from marketplace.catalog import FILE, Catalog, CatalogError, Owner, Repository
 
 
 def test_read_keeps_listed_order_and_selection_rules(catalog: Catalog) -> None:
     assert list(catalog.plugins) == ["rust", "diesel", "python"]
     assert catalog.plugins["rust"].match == ("Cargo.toml", "*.rs")
     assert catalog.plugins["diesel"].dependencies == ("rust",)
-    assert catalog.repositories == ["python", "rust"]
+    assert catalog.repositories == [
+        Repository(Owner.TOMMYSTANDARDS, "python"),
+        Repository(Owner.TOMMYSTANDARDS, "rust"),
+    ]
 
 
 def test_read_accepts_the_committed_list(repository_root: Path) -> None:
@@ -39,12 +42,31 @@ def test_source_pins_a_nested_plugin_by_subdirectory(catalog: Catalog) -> None:
     }
 
 
+def test_source_addresses_a_plugin_from_the_owner_it_names(
+    write_list: Callable[[str], Path],
+) -> None:
+    catalog = Catalog.read(
+        write_list('[plugins.a]\nowner = "tjentic"\nrepository = "standards"\n')
+    )
+
+    assert catalog.plugins["a"].source("a" * 40) == {
+        "source": "url",
+        "url": "https://github.com/tjentic/standards.git",
+        "sha": "a" * 40,
+    }
+
+
 @pytest.mark.parametrize(
     ("plugins", "reason"),
     [
         ('[plugins.a]\nrepository = "r"\nsha = "x"\n', "Extra inputs"),
         ('[plugins.A]\nrepository = "r"\n', "pattern"),
         ('[plugins.a]\nrepository = "../r"\n', "pattern"),
+        ('[plugins.a]\nrepository = "r"\nowner = "another"\n', "Input should be"),
+        (
+            '[plugins.a]\nrepository = "r"\nowner = "https://example.com/tjentic"\n',
+            "Input should be",
+        ),
         ('[plugins.a]\nrepository = "r"\npath = "../b"\n', "normalized path"),
         ('[plugins.a]\nrepository = "r"\npath = "/b"\n', "normalized path"),
         ('[plugins.a]\nrepository = "r"\npath = "b\\\\c"\n', "normalized path"),

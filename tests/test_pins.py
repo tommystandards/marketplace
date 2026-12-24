@@ -4,9 +4,14 @@ from pathlib import Path
 
 import pytest
 
+from marketplace.catalog import Owner, Repository
 from marketplace.pins import PinError, head, recorded, require
 
 RUST = "https://github.com/tommystandards/rust.git"
+
+
+def ours(name: str) -> Repository:
+    return Repository(Owner.TOMMYSTANDARDS, name)
 
 
 def manifest(path: Path, *sources: dict[str, str]) -> Path:
@@ -25,7 +30,9 @@ def test_recorded_maps_each_repository_to_its_pin(tmp_path: Path) -> None:
     )
     second = manifest(tmp_path / "b.json", {"url": RUST, "sha": "a" * 40})
 
-    assert recorded([first, second, tmp_path / "missing.json"]) == {"rust": "a" * 40}
+    assert recorded([first, second, tmp_path / "missing.json"]) == {
+        ours("rust"): "a" * 40
+    }
 
 
 def test_recorded_rejects_two_pins_for_one_repository(tmp_path: Path) -> None:
@@ -40,6 +47,7 @@ def test_recorded_rejects_two_pins_for_one_repository(tmp_path: Path) -> None:
     ("source", "reason"),
     [
         ({"url": "https://github.com/other/rust.git", "sha": "a" * 40}, "not a"),
+        ({"url": "https://example.com/tjentic/rust.git", "sha": "a" * 40}, "not a"),
         ({"url": RUST, "sha": "main"}, "pattern"),
         ({"url": RUST, "sha": "A" * 40}, "pattern"),
         ({"url": RUST}, "sha"),
@@ -66,11 +74,11 @@ def test_head_reports_an_unreachable_repository(tmp_path: Path) -> None:
 
 
 def test_require_keeps_only_the_listed_repositories() -> None:
-    pins = {"rust": "a" * 40, "old-standards": "b" * 40}
+    pins = {ours("rust"): "a" * 40, ours("old-standards"): "b" * 40}
 
-    assert require(pins, ["rust"]) == {"rust": "a" * 40}
+    assert require(pins, [ours("rust")]) == {ours("rust"): "a" * 40}
 
 
 def test_require_names_each_repository_without_a_pin() -> None:
-    with pytest.raises(PinError, match="No pin for dev, python"):
-        require({}, ["dev", "python"])
+    with pytest.raises(PinError, match="No pin for tommystandards/dev, tjentic/dev"):
+        require({}, [ours("dev"), Repository(Owner.TJENTIC, "dev")])

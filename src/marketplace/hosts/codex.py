@@ -7,19 +7,19 @@ import json
 from collections.abc import Mapping
 from pathlib import PurePosixPath
 
-from marketplace.catalog import Catalog
+from marketplace.catalog import Catalog, Repository
 
 PATH = PurePosixPath(".agents/plugins/marketplace.json")
 
 
-def render(catalog: Catalog, pins: Mapping[str, str]) -> str:
+def render(catalog: Catalog, pins: Mapping[Repository, str]) -> str:
     manifest = {
         "name": catalog.name,
         "interface": {"displayName": catalog.display_name},
         "plugins": [
             {
                 "name": name,
-                "source": plugin.source(pins[plugin.repository]),
+                "source": plugin.source(pins[plugin.publisher]),
                 "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
                 "category": "Productivity",
             }

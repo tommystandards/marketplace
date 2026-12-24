@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from marketplace.catalog import Catalog
+from marketplace.catalog import Catalog, Owner, Repository
 from marketplace.manifests import MANIFESTS, generate, pinned, stale
 from marketplace.pins import PinError
 
@@ -82,9 +82,28 @@ def test_generate_keeps_recorded_pins_and_resolves_only_new_repositories(
     assert written == [manifest.PATH for manifest in MANIFESTS]
     assert heads.asked == ["https://github.com/tommystandards/dev.git"]
     assert pinned(generated, catalog) == {
-        "rust": "c" * 40,
-        "dev": "d" * 40,
+        Repository(Owner.TOMMYSTANDARDS, "rust"): "c" * 40,
+        Repository(Owner.TOMMYSTANDARDS, "dev"): "d" * 40,
     }
+
+
+def test_generate_pins_one_repository_name_apart_for_each_owner(
+    write_list: Callable[[str], Path],
+) -> None:
+    path = write_list(
+        '[plugins.ours]\nrepository = "standards"\n'
+        '[plugins.theirs]\nowner = "tjentic"\nrepository = "standards"\n'
+    )
+    heads = {
+        "https://github.com/tommystandards/standards.git": "a" * 40,
+        "https://github.com/tjentic/standards.git": "b" * 40,
+    }
+
+    generate(path.parent, Catalog.read(path), Resolver(heads))
+
+    for manifest in MANIFESTS:
+        text = (path.parent / manifest.PATH).read_text(encoding="utf-8")
+        assert dict(RENOVATE.findall(text)) == heads
 
 
 def test_renovate_matches_every_pin_in_both_manifests(
@@ -103,7 +122,8 @@ def test_one_publisher_merge_moves_every_pin_and_checks_clean(
         renovate(generated / manifest.PATH, RUST, "c" * 40)
 
     assert stale(generated, catalog) == []
-    assert pinned(generated, catalog)["rust"] == "c" * 40
+    rust = Repository(Owner.TOMMYSTANDARDS, "rust")
+    assert pinned(generated, catalog)[rust] == "c" * 40
 
 
 def test_check_fails_when_only_one_manifest_moves(
@@ -144,7 +164,9 @@ def test_check_fails_when_a_manifest_is_edited_by_hand(
 def test_check_requires_a_pin_for_every_listed_repository(
     project: Path, catalog: Catalog
 ) -> None:
-    with pytest.raises(PinError, match="No pin for python, rust"):
+    with pytest.raises(
+        PinError, match="No pin for tommystandards/python, tommystandards/rust"
+    ):
         stale(project, catalog)
 
 

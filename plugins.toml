@@ -1,5 +1,8 @@
 # Every plugin the tommystandards organization publishes.
 #
+# A plugin's `repository` is on GitHub under `tommystandards`, unless its `owner` names
+# another organization that `marketplace.catalog.Owner` lists.
+#
 # `marketplace generate` writes the Claude Code and Codex manifests from this list.
 # The commit each repository is pinned to lives only in those manifests, where Renovate
 # moves it. `marketplace check` fails when this list and either manifest disagree.

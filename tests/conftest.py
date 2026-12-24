@@ -64,7 +64,7 @@ type Publish = Callable[[str, dict[str, str]], str]
 
 @pytest.fixture
 def github(tmp_path: Path) -> Path:
-    """A folder standing in for the organization on GitHub, one repository each."""
+    """A folder standing in for GitHub, one folder for each owner."""
     path = tmp_path / "github"
     path.mkdir()
     return path
@@ -95,7 +95,7 @@ def publish(github: Path) -> Publish:
     def commit(name: str, files: dict[str, str]) -> str:
         repository = github / f"{name}.git"
         if not repository.is_dir():
-            repository.mkdir()
+            repository.mkdir(parents=True)
             git(repository, "init", "--quiet")
         for relative, text in files.items():
             (repository / relative).parent.mkdir(parents=True, exist_ok=True)

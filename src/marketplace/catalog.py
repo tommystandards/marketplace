@@ -1,7 +1,9 @@
-"""The list of every plugin the organization publishes, read from `plugins.toml`."""
+"""The list of every plugin in the marketplace, read from `plugins.toml`."""
 
 import graphlib
 import tomllib
+from dataclasses import dataclass
+from enum import StrEnum
 from pathlib import Path, PurePosixPath
 from typing import Annotated, Self
 
@@ -18,24 +20,40 @@ from pydantic import (
 from marketplace.errors import MarketplaceError
 
 FILE = "plugins.toml"
-ORGANIZATION = "tommystandards"
 
 type Name = Annotated[str, StringConstraints(pattern=r"^[a-z][a-z0-9-]*$")]
 type Text = Annotated[str, StringConstraints(min_length=1)]
 
 
-_GITHUB = f"https://github.com/{ORGANIZATION}/"
+class Owner(StrEnum):
+    """A GitHub organization whose repositories the marketplace may list."""
+
+    TOMMYSTANDARDS = "tommystandards"
+    TJENTIC = "tjentic"
 
 
-def repository_url(repository: str) -> str:
-    return f"{_GITHUB}{repository}.git"
+@dataclass(frozen=True, slots=True, order=True)
+class Repository:
+    """A publisher repository on GitHub."""
 
+    owner: Owner
+    name: str
 
-def repository_of(url: str) -> str | None:
-    """The organization repository a clone URL names, or None for another URL."""
-    if url.startswith(_GITHUB) and url.endswith(".git"):
-        return url.removeprefix(_GITHUB).removesuffix(".git")
-    return None
+    def __str__(self) -> str:
+        return f"{self.owner}/{self.name}"
+
+    @property
+    def url(self) -> str:
+        return f"https://github.com/{self}.git"
+
+    @classmethod
+    def from_url(cls, url: str) -> Self | None:
+        """The repository a clone URL names, or None for any other address."""
+        for owner in Owner:
+            prefix = f"https://github.com/{owner}/"
+            if url.startswith(prefix) and url.endswith(".git"):
+                return cls(owner, url.removeprefix(prefix).removesuffix(".git"))
+        return None
 
 
 class CatalogError(MarketplaceError):
@@ -48,6 +66,7 @@ class Plugin(BaseModel):
     model_config = ConfigDict(frozen=True, extra="forbid")
 
     repository: Name
+    owner: Owner = Owner.TOMMYSTANDARDS
     path: str = ""
     dependencies: tuple[Name, ...] = ()
     match: tuple[Text, ...] = ()
@@ -66,19 +85,19 @@ class Plugin(BaseModel):
         return path
 
     @property
-    def url(self) -> str:
-        return repository_url(self.repository)
+    def publisher(self) -> Repository:
+        return Repository(self.owner, self.repository)
 
     def source(self, pin: str) -> dict[str, str]:
         """The plugin source both hosts install, pinned to one commit."""
         if self.path:
             return {
                 "source": "git-subdir",
-                "url": self.url,
+                "url": self.publisher.url,
                 "path": self.path,
                 "sha": pin,
             }
-        return {"source": "url", "url": self.url, "sha": pin}
+        return {"source": "url", "url": self.publisher.url, "sha": pin}
 
 
 class Catalog(BaseModel):
@@ -109,8 +128,8 @@ class Catalog(BaseModel):
         return self
 
     @property
-    def repositories(self) -> list[str]:
-        return sorted({plugin.repository for plugin in self.plugins.values()})
+    def repositories(self) -> list[Repository]:
+        return sorted({plugin.publisher for plugin in self.plugins.values()})
 
     @classmethod
     def read(cls, path: Path) -> Self:
