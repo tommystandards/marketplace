@@ -24,7 +24,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/bash.git",
         "path": "plugins/bash",
-        "sha": "5d06d8ecd0ff4f502b67af60775c576f32ef1fc7"
+        "sha": "86d21254f2a202da574ab1c717f5e1b71dc196f3"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -52,7 +52,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "917183f1166ce64e697c077425e313f444b31f9b"
+        "sha": "dd146dedf845b396e9662d301c7e672b81953bdb"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -94,7 +94,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github",
-        "sha": "4163c136708d3e3b121109f76ff8b820141adaa7"
+        "sha": "00ddf0b24fc033ea1fc6a217269ec62489f35921"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -108,7 +108,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github-actions",
-        "sha": "4163c136708d3e3b121109f76ff8b820141adaa7"
+        "sha": "00ddf0b24fc033ea1fc6a217269ec62489f35921"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "1ec7524d17974d5b37881459a292442cfca28fda"
+        "sha": "600473566dce012722a349d3777eb241e86050ee"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "2b01eb59b06436a5686e1b406757eda01e929e96"
+        "sha": "c700f78bbd2bf5549c36dcbebd9ad46c7566c16d"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -192,7 +192,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/rust",
-        "sha": "2db2eaebb0cc51f45a72552f9d7235ca167bdaf2"
+        "sha": "fee0c7ddb8ce8db1330f2361f07c3e5e9a1d4ec1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -206,7 +206,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/diesel",
-        "sha": "2db2eaebb0cc51f45a72552f9d7235ca167bdaf2"
+        "sha": "fee0c7ddb8ce8db1330f2361f07c3e5e9a1d4ec1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -220,7 +220,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/seaorm",
-        "sha": "2db2eaebb0cc51f45a72552f9d7235ca167bdaf2"
+        "sha": "fee0c7ddb8ce8db1330f2361f07c3e5e9a1d4ec1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -234,7 +234,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/sqlx",
-        "sha": "2db2eaebb0cc51f45a72552f9d7235ca167bdaf2"
+        "sha": "fee0c7ddb8ce8db1330f2361f07c3e5e9a1d4ec1"
       },
       "policy": {
         "installation": "AVAILABLE",
