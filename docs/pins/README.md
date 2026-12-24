@@ -22,6 +22,11 @@ publisher merge changes only the files Renovate already updates.
 | CI runs on that pull request | `marketplace check` passes because both manifests still agree with each other and with the list. `marketplace verify` fetches the new commit and checks it still publishes each listed plugin. |
 | CI passes | Renovate merges the pull request. |
 
+A publisher may belong to another organization that
+[`plugins.toml`](../add-a-plugin/README.md) names as the plugin's `owner`. Its pin
+moves the same way. The preset decides when: it moves `tommystandards` and `tjentic`
+pins at any time.
+
 Every plugin from one repository shares its pin: `rust`, `diesel`, `seaorm` and
 `sqlx` all install the same `tommystandards/rust` commit. `marketplace check` fails if
 the two manifests, or two plugins from one repository, disagree, and if a manifest

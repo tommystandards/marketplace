@@ -8,7 +8,7 @@ from typing import Annotated
 
 from pydantic import BaseModel, StringConstraints, ValidationError
 
-from marketplace.catalog import ORGANIZATION, repository_of
+from marketplace.catalog import Owner, Repository
 from marketplace.errors import MarketplaceError
 
 type Sha = Annotated[str, StringConstraints(pattern=r"^[0-9a-f]{40}$")]
@@ -31,9 +31,9 @@ class _Manifest(BaseModel):
     plugins: list[_Entry]
 
 
-def recorded(paths: Iterable[Path]) -> dict[str, str]:
+def recorded(paths: Iterable[Path]) -> dict[Repository, str]:
     """Map each repository to the one commit every existing manifest pins it to."""
-    pins: dict[str, str] = {}
+    pins: dict[Repository, str] = {}
     for path in paths:
         if not path.is_file():
             continue
@@ -43,8 +43,9 @@ def recorded(paths: Iterable[Path]) -> dict[str, str]:
             raise PinError(f"{path}: {error}") from error
         for entry in manifest.plugins:
             url = entry.source.url
-            if (repository := repository_of(url)) is None:
-                raise PinError(f"{path}: {url} is not a {ORGANIZATION} repository")
+            if (repository := Repository.from_url(url)) is None:
+                owners = " or ".join(Owner)
+                raise PinError(f"{path}: {url} is not a {owners} repository")
             if pins.setdefault(repository, entry.source.sha) != entry.source.sha:
                 raise PinError(
                     f"{path}: {repository} is pinned to both "
@@ -53,14 +54,16 @@ def recorded(paths: Iterable[Path]) -> dict[str, str]:
     return pins
 
 
-def require(pins: Mapping[str, str], repositories: Iterable[str]) -> dict[str, str]:
+def require(
+    pins: Mapping[Repository, str], repositories: Iterable[Repository]
+) -> dict[Repository, str]:
     """The pins of the given repositories, failing when one has none."""
     wanted = list(repositories)
-    if missing := [name for name in wanted if name not in pins]:
+    if missing := [str(repository) for repository in wanted if repository not in pins]:
         raise PinError(
             f"No pin for {', '.join(missing)}. Run: uv run marketplace generate"
         )
-    return {name: pins[name] for name in wanted}
+    return {repository: pins[repository] for repository in wanted}
 
 
 def head(url: str) -> str:

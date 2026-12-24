@@ -5,20 +5,20 @@ from pathlib import Path, PurePosixPath
 from typing import Protocol
 
 import marketplace.pins
-from marketplace.catalog import Catalog, repository_url
+from marketplace.catalog import Catalog, Repository
 from marketplace.hosts import claude, codex
 
 
 class Manifest(Protocol):
     PATH: PurePosixPath
 
-    def render(self, catalog: Catalog, pins: Mapping[str, str]) -> str: ...
+    def render(self, catalog: Catalog, pins: Mapping[Repository, str]) -> str: ...
 
 
 MANIFESTS: tuple[Manifest, ...] = (claude, codex)
 
 
-def recorded(root: Path) -> dict[str, str]:
+def recorded(root: Path) -> dict[Repository, str]:
     """The pins both manifests agree on, keyed by repository."""
     return marketplace.pins.recorded(root / manifest.PATH for manifest in MANIFESTS)
 
@@ -29,7 +29,7 @@ def generate(
     """Rewrite both manifests, keeping each recorded pin and resolving new ones."""
     current = recorded(root)
     chosen = {
-        repository: current.get(repository) or resolve(repository_url(repository))
+        repository: current.get(repository) or resolve(repository.url)
         for repository in catalog.repositories
     }
     written = []
@@ -43,7 +43,7 @@ def generate(
     return written
 
 
-def pinned(root: Path, catalog: Catalog) -> dict[str, str]:
+def pinned(root: Path, catalog: Catalog) -> dict[Repository, str]:
     """The recorded pins, requiring one for every listed repository."""
     return marketplace.pins.require(recorded(root), catalog.repositories)
 

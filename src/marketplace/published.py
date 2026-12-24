@@ -6,7 +6,7 @@ from pathlib import Path, PurePosixPath
 
 from pydantic import BaseModel, ValidationError
 
-from marketplace.catalog import Catalog, repository_url
+from marketplace.catalog import Catalog, Repository
 from marketplace.errors import MarketplaceError
 
 # Codex reads the Claude manifest when a plugin has no Codex manifest of its own.
@@ -22,7 +22,9 @@ class _PluginManifest(BaseModel):
     name: str
 
 
-def problems(catalog: Catalog, pins: Mapping[str, str], store: Path) -> list[str]:
+def problems(
+    catalog: Catalog, pins: Mapping[Repository, str], store: Path
+) -> list[str]:
     """Fetch every pinned commit into `store` and describe each mismatch found."""
     _git(store, "init", "--quiet", "--bare")
     for repository in catalog.repositories:
@@ -36,29 +38,27 @@ def problems(catalog: Catalog, pins: Mapping[str, str], store: Path) -> list[str
             "--no-tags",
             "--depth=1",
             "--",
-            repository_url(repository),
+            repository.url,
             pins[repository],
         )
     found = []
     for name, plugin in catalog.plugins.items():
-        pin = pins[plugin.repository]
+        pin = pins[plugin.publisher]
         directory = PurePosixPath(plugin.path or ".")
         for manifest in (_REQUIRED, _OPTIONAL):
             location = f"{pin}:{(directory / manifest).as_posix()}"
             contents = _blob(store, location)
             if contents is None:
                 if manifest == _REQUIRED:
-                    found.append(f"{name}: {plugin.repository} has no {location}")
+                    found.append(f"{name}: {plugin.publisher} has no {location}")
                 continue
             try:
                 published = _PluginManifest.model_validate_json(contents).name
             except ValidationError:
-                found.append(f"{name}: {plugin.repository} {location} is invalid")
+                found.append(f"{name}: {plugin.publisher} {location} is invalid")
                 continue
             if published != name:
-                found.append(
-                    f"{name}: {plugin.repository} {location} names {published}"
-                )
+                found.append(f"{name}: {plugin.publisher} {location} names {published}")
     return found
 
 

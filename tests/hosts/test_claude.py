@@ -1,9 +1,12 @@
 import json
 
-from marketplace.catalog import Catalog
+from marketplace.catalog import Catalog, Owner, Repository
 from marketplace.hosts import claude
 
-PINS = {"rust": "a" * 40, "python": "b" * 40}
+PINS = {
+    Repository(Owner.TOMMYSTANDARDS, "rust"): "a" * 40,
+    Repository(Owner.TOMMYSTANDARDS, "python"): "b" * 40,
+}
 
 
 def test_render_names_the_marketplace_and_its_owner(catalog: Catalog) -> None:
