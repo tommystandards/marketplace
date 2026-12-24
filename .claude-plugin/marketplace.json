@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "f7bd95cc149c874bc928f488894cd4d12322d0a8"
+        "sha": "ee982046ee1d1bdb75da8ac4504e2ccb78bd070d"
       }
     },
     {
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "dd146dedf845b396e9662d301c7e672b81953bdb"
+        "sha": "d365cd25d5f640e72af2fe1f717584cc81094491"
       },
       "dependencies": [
         "design"
@@ -50,7 +50,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/design.git",
         "path": "plugins/design",
-        "sha": "6183b77b3d305d30bbeedbde94e5bdbc9b08455e"
+        "sha": "7fd0ee2c147b325b42080c6c9aed08598cc3f4e6"
       }
     },
     {
@@ -68,7 +68,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github",
-        "sha": "00ddf0b24fc033ea1fc6a217269ec62489f35921"
+        "sha": "27ac7bf954cb175a40fa157f27f3b335df120ffc"
       }
     },
     {
@@ -77,7 +77,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github-actions",
-        "sha": "00ddf0b24fc033ea1fc6a217269ec62489f35921"
+        "sha": "27ac7bf954cb175a40fa157f27f3b335df120ffc"
       }
     },
     {
@@ -104,7 +104,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "c700f78bbd2bf5549c36dcbebd9ad46c7566c16d"
+        "sha": "aa8b3937c9f7221560e1ae375cfa6aac487934f0"
       }
     },
     {
@@ -221,7 +221,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/standards.git",
         "path": "plugins/tjentic",
-        "sha": "af3cbc97d2734fd4374fd547122cfe88f7b03642"
+        "sha": "23095ba42ea9de3eef75f91d9033ddabf516eca3"
       },
       "dependencies": [
         "dev"
