@@ -222,7 +222,10 @@
         "url": "https://github.com/tjentic/standards.git",
         "path": "plugins/tjentic",
         "sha": "af3cbc97d2734fd4374fd547122cfe88f7b03642"
-      }
+      },
+      "dependencies": [
+        "dev"
+      ]
     }
   ]
 }
