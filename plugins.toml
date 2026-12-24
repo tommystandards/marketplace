@@ -1,4 +1,4 @@
-# Every plugin the tommystandards organization publishes.
+# Every plugin the tommystandards organization publishes, and TJentic's own.
 #
 # A plugin's `repository` is on GitHub under `tommystandards`, unless its `owner` names
 # another organization that `marketplace.catalog.Owner` lists.
@@ -14,7 +14,7 @@
 name = "tommystandards"
 display-name = "tommystandards"
 owner = "tommystandards"
-description = "Every plugin the tommystandards organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template."
+description = "Every plugin the tommystandards organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template. Also TJentic's own plugin."
 
 [plugins.agent]
 repository = "agent"
@@ -122,3 +122,9 @@ dependencies = ["dotnet"]
 [plugins.template]
 repository = "plugin-template"
 path = "plugins/template"
+
+# TJentic's own plugin. No file names identify it. Select it explicitly.
+[plugins.tjentic]
+owner = "tjentic"
+repository = "standards"
+path = "plugins/tjentic"
