@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "600473566dce012722a349d3777eb241e86050ee"
+        "sha": "fce117470d14b48d5326e0e610ce3de4e290d51e"
       }
     },
     {
@@ -212,7 +212,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "ef1032ebabc8be84419945ad38ce1f77f585fd48"
+        "sha": "7cdc58c4056b0283d3f4d11af69a1593ab72058a"
       }
     },
     {
