@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "ee982046ee1d1bdb75da8ac4504e2ccb78bd070d"
+        "sha": "617da1a79f92cd3e7ca0dff32886c36c26282dc4"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -24,7 +24,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/bash.git",
         "path": "plugins/bash",
-        "sha": "86d21254f2a202da574ab1c717f5e1b71dc196f3"
+        "sha": "1d84fdc384477f028acfc56595b288975045b64c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -66,7 +66,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/design.git",
         "path": "plugins/design",
-        "sha": "7fd0ee2c147b325b42080c6c9aed08598cc3f4e6"
+        "sha": "2d1aa6c95ccc98d9d5af8115509504ca5615ffad"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -80,7 +80,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/dotnet",
-        "sha": "1311d92365cedf8ca4315d43ce6ce94e5c673e89"
+        "sha": "81873e8eef1c90226bf7f4c86f9524d087fad8a8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "fce117470d14b48d5326e0e610ce3de4e290d51e"
+        "sha": "e03dc5935c1f8d87c060aa2d446dbd1bc9bf0e91"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -136,7 +136,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "36d16f770fcf7b62b609261c758d293bbe200f0f"
+        "sha": "882f4fe31425eab4e3a90f272d8d71c829ce5600"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "aa8b3937c9f7221560e1ae375cfa6aac487934f0"
+        "sha": "27e0363a4840c83582c9e1bccc95cf10019106db"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/work.git",
         "path": "plugins/work",
-        "sha": "95880ce29b98c63c82c75b5f1d94d445d2c91a2e"
+        "sha": "f83d5106395b2e9439df5b02c559278a8b7ca32d"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -248,7 +248,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/efcore",
-        "sha": "1311d92365cedf8ca4315d43ce6ce94e5c673e89"
+        "sha": "81873e8eef1c90226bf7f4c86f9524d087fad8a8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -262,7 +262,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/aspnetcore",
-        "sha": "1311d92365cedf8ca4315d43ce6ce94e5c673e89"
+        "sha": "81873e8eef1c90226bf7f4c86f9524d087fad8a8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -276,7 +276,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/aspire",
-        "sha": "1311d92365cedf8ca4315d43ce6ce94e5c673e89"
+        "sha": "81873e8eef1c90226bf7f4c86f9524d087fad8a8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -290,7 +290,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "7cdc58c4056b0283d3f4d11af69a1593ab72058a"
+        "sha": "fc569c9afb873e4aa0c344ef678ea5a531982461"
       },
       "policy": {
         "installation": "AVAILABLE",
