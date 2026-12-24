@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "606ccf19b3239ad2a27d606a829d9413aec8d4df"
+        "sha": "a05a819b144c32503696678200717854f9152176"
       },
       "dependencies": [
         "design"
@@ -68,7 +68,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github",
-        "sha": "27ac7bf954cb175a40fa157f27f3b335df120ffc"
+        "sha": "4bb1fd927627b6d07215b495dd004b212ca6cca3"
       }
     },
     {
@@ -77,7 +77,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github-actions",
-        "sha": "27ac7bf954cb175a40fa157f27f3b335df120ffc"
+        "sha": "4bb1fd927627b6d07215b495dd004b212ca6cca3"
       }
     },
     {
@@ -104,7 +104,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "27e0363a4840c83582c9e1bccc95cf10019106db"
+        "sha": "1b0474f3bbe940229af211fbe296ccc94ddf9b38"
       }
     },
     {
