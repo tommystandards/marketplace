@@ -38,4 +38,4 @@ jobs:
         run: uv tool run --isolated --from git+https://github.com/tommystandards/python.git@e2699b38babef98f27695b9c3fbccbe14a15af46 check-python-standards --root .
       - name: Links and instruction files
         if: runner.os == 'Linux'
-        run: uv tool run --isolated --from "git+https://github.com/tommystandards/documentation.git@fce117470d14b48d5326e0e610ce3de4e290d51e#subdirectory=packages/check-docs" check-docs --root .
+        run: uv tool run --isolated --from "git+https://github.com/tommystandards/documentation.git@e03dc5935c1f8d87c060aa2d446dbd1bc9bf0e91#subdirectory=packages/check-docs" check-docs --root .
