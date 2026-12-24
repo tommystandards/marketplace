@@ -124,7 +124,10 @@ repository = "plugin-template"
 path = "plugins/template"
 
 # TJentic's own plugin. No file names identify it. Select it explicitly.
+# tjentic:upgrades applies dev:workarounds. Codex has no dependencies, so a Codex project selects
+# dev itself.
 [plugins.tjentic]
 owner = "tjentic"
 repository = "standards"
 path = "plugins/tjentic"
+dependencies = ["dev"]
