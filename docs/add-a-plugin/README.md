@@ -1,6 +1,6 @@
 # Add or change a plugin
 
-Every plugin in this marketplace has one table in
+Every plugin the tommystandards organization publishes has one table in
 [`plugins.toml`](../../plugins.toml). The two manifests are generated from it, so
 never edit them by hand.
 

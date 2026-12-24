@@ -1,6 +1,6 @@
 {
   "name": "tommystandards",
-  "description": "Every plugin the tommystandards organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template. Also TJentic's own plugin.",
+  "description": "Every plugin the tommystandards organization publishes: agent, Bash, C++, design, development, documentation, .NET, GitHub, learning, personal, Python, Rust and work conventions, and the plugin template.",
   "owner": {
     "name": "tommystandards"
   },
@@ -213,15 +213,6 @@
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
         "sha": "98a7ed5f4e533a40d1ebf3b0956496af68c65883"
-      }
-    },
-    {
-      "name": "tjentic",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/tjentic/standards.git",
-        "path": "plugins/tjentic",
-        "sha": "7286e417e6cc47498f827bb33aa1dc0018c3c5a2"
       }
     }
   ]
