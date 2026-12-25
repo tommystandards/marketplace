@@ -4,4 +4,4 @@ permissions:
   contents: read
 jobs:
   standards:
-    uses: tommystandards/plugin-template/.github/workflows/repository-standards.yml@ab141854931a6970db503994caa9a9ab52b02015
+    uses: tommystandards/plugin-template/.github/workflows/repository-standards.yml@9db1a08fb9b27e2a6dcb25fca2d61b58e73e37db
