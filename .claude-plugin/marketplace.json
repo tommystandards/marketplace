@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "7133baaa9a46a1f7afd2e5e331fe42cd73d7b32d"
+        "sha": "4eec7b439534e78ce89874a027d9c017976b0a68"
       }
     },
     {
@@ -20,7 +20,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/bash.git",
         "path": "plugins/bash",
-        "sha": "867fa13aec5d22f22b27918ba7bf3ba6ae4e8325"
+        "sha": "e7606ebe4cd3b26b2446aafe7d9877ddd8bc2e25"
       }
     },
     {
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "1dccaeb2ee752a083b6b71cfee4f30d494bc44b2"
+        "sha": "1374ef7b64348620553727bb5e2b60b13e1787ea"
       },
       "dependencies": [
         "design"
@@ -50,7 +50,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/design.git",
         "path": "plugins/design",
-        "sha": "e59f607f61b0773bc5e9b212c3ec4619c79f8db3"
+        "sha": "fe5529e8329a74365bcb3d6995eb830c30471d47"
       }
     },
     {
@@ -59,7 +59,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/dotnet",
-        "sha": "17ac0ab10c9e0ed460c58eb013e624a96792e46c"
+        "sha": "0e8347940b48bdfd67d7523e2af7da30f7fc1058"
       }
     },
     {
@@ -68,7 +68,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github",
-        "sha": "f7f7665df74b095a7d3342898e8851f44a9134f3"
+        "sha": "b3a6d9470f2629650cbe97a27ce69e53cecf0bce"
       }
     },
     {
@@ -77,7 +77,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github-actions",
-        "sha": "f7f7665df74b095a7d3342898e8851f44a9134f3"
+        "sha": "b3a6d9470f2629650cbe97a27ce69e53cecf0bce"
       }
     },
     {
@@ -95,7 +95,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "af9d727cb32f0eb4f2d0e44583989b2b5ee277f7"
+        "sha": "183448a5a059a15362426b69ed8d80f682a44d12"
       }
     },
     {
@@ -176,7 +176,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/efcore",
-        "sha": "17ac0ab10c9e0ed460c58eb013e624a96792e46c"
+        "sha": "0e8347940b48bdfd67d7523e2af7da30f7fc1058"
       },
       "dependencies": [
         "dotnet"
@@ -188,7 +188,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/aspnetcore",
-        "sha": "17ac0ab10c9e0ed460c58eb013e624a96792e46c"
+        "sha": "0e8347940b48bdfd67d7523e2af7da30f7fc1058"
       },
       "dependencies": [
         "dotnet"
@@ -200,7 +200,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dotnet.git",
         "path": "plugins/aspire",
-        "sha": "17ac0ab10c9e0ed460c58eb013e624a96792e46c"
+        "sha": "0e8347940b48bdfd67d7523e2af7da30f7fc1058"
       },
       "dependencies": [
         "dotnet"
@@ -212,7 +212,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "eb1b9ee2dd5cb504a4db1f63a45bb3aff16535d3"
+        "sha": "d065d250961f3d6528b0ad531d8ac616f22990df"
       }
     },
     {
@@ -221,7 +221,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/standards.git",
         "path": "plugins/tjentic",
-        "sha": "e4073628d7ac8e34bd3829f4a289279d742e1f55"
+        "sha": "dc02b7a7bf71c24fcbd2e5c390990fc1322a084f"
       },
       "dependencies": [
         "dev"
