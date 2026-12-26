@@ -66,7 +66,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/design.git",
         "path": "plugins/design",
-        "sha": "fe5529e8329a74365bcb3d6995eb830c30471d47"
+        "sha": "d64e0d3a8e9bd0b8022063d112e03324293eb63f"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "6785989d9bfaf5740765a0e6d343a1883c5969ce"
+        "sha": "ff1c63540e765ce936fd751935d2259e4794e4ba"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "c1950fdc4149eebd0fdef68b1bf89dbf0b61ef99"
+        "sha": "c2cbc2f340aff2b2fe86fec287a58ab1cdb07481"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/work.git",
         "path": "plugins/work",
-        "sha": "839363d05ca238387632e5e391b39cf69888b22d"
+        "sha": "90f2b8b5b0d8820a055423642b2c4876ef8ce04b"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/python.git",
         "path": "plugins/python",
-        "sha": "d3108e3c1d3bda7723f2be9825baeb98accf7ce6"
+        "sha": "fe717595b441ef233ba17096552632337340607b"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -290,7 +290,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "d065d250961f3d6528b0ad531d8ac616f22990df"
+        "sha": "02094dddc0a8f1222e555a5cd92ac5bf0bd7d590"
       },
       "policy": {
         "installation": "AVAILABLE",
