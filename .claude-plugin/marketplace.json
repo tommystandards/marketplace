@@ -212,7 +212,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "9db1a08fb9b27e2a6dcb25fca2d61b58e73e37db"
+        "sha": "eb1b9ee2dd5cb504a4db1f63a45bb3aff16535d3"
       }
     },
     {
@@ -221,7 +221,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/standards.git",
         "path": "plugins/tjentic",
-        "sha": "465981e3dd4ec830edbb12339077933d07fcbc53"
+        "sha": "c61ac51672e63a9fb5644ecaae502efb7c0fdc2f"
       },
       "dependencies": [
         "dev"
