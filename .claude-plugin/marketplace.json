@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "10b4ab228927836ad1c981c860989e737a20b6f7"
+        "sha": "cf6b9422f7c008dc7f3c2e8c1408ffa6edbd20db"
       }
     },
     {
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "e68186cc95ee428ab4cd1b4b8bcf6b3f070fea54"
+        "sha": "985345646b8230a976f9cf70ccd6187299531d4e"
       },
       "dependencies": [
         "design"
@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "ef281fe52e86012e4667b8a18fc97b4d5d3c5aaf"
+        "sha": "ae368ba864eaacdeea5f21534b4af230bb5f19d3"
       }
     },
     {
@@ -95,7 +95,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "65fd056fbbc4c98b978bcab64906d782197d9a8b"
+        "sha": "656fe3c4630aa99b6e1262c00979acdf2274e69a"
       }
     },
     {
@@ -104,7 +104,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "d0c8504ea7d25a70380720f06c7410f87de49d92"
+        "sha": "17748bbfa5eb6f74978deb40c17786025dbb1d57"
       }
     },
     {
@@ -212,7 +212,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "574a99078d6576c48d53634deaeddecb0f9f5a2d"
+        "sha": "54a8c60bfeb434f85211b8f4f226275fe5bbad69"
       }
     },
     {
@@ -221,7 +221,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/standards.git",
         "path": "plugins/tjentic",
-        "sha": "fcc1cca9350d820f101e147ef0c626e0c3ffa4d8"
+        "sha": "a4d684c3c20601570cc8dde9958d7f9a48784f1c"
       },
       "dependencies": [
         "dev"
