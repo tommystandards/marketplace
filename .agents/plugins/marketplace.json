@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "cf6b9422f7c008dc7f3c2e8c1408ffa6edbd20db"
+        "sha": "0e9e77f92d9907371cba70102efad0b5442f9e75"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -52,7 +52,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "985345646b8230a976f9cf70ccd6187299531d4e"
+        "sha": "2f761ae0fcfa633bbecab0ce186cf6195286bc4a"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -136,7 +136,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "656fe3c4630aa99b6e1262c00979acdf2274e69a"
+        "sha": "4402b788b50385e8d8b6ff61c52a2b046ab31cf1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -150,7 +150,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/personal.git",
         "path": "plugins/personal",
-        "sha": "17748bbfa5eb6f74978deb40c17786025dbb1d57"
+        "sha": "88dd8ee2d4e1d3d8058b04153732443ec9d62062"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/work.git",
         "path": "plugins/work",
-        "sha": "59edaf3cea92d6130df59ba589cd710047db9671"
+        "sha": "9b0f0f1b0f649835a4e687b150001c9aa1ac2e60"
       },
       "policy": {
         "installation": "AVAILABLE",
