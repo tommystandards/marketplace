@@ -35,7 +35,7 @@ jobs:
         run: uv run --locked marketplace verify
       - name: Python standards
         if: runner.os == 'Linux'
-        run: uv tool run --isolated --from git+https://github.com/tommystandards/python.git@39319ebc96192c322559dad6a40fcc041b3b9735 check-python-standards --root .
+        run: uv tool run --isolated --from git+https://github.com/tommystandards/python.git@e2dd142d670b0d7a945ba8f70d1927f0bb5ba1f5 check-python-standards --root .
       - name: Links and instruction files
         if: runner.os == 'Linux'
-        run: uv tool run --isolated --from "git+https://github.com/tommystandards/documentation.git@b7c31863ea82a0c9dc326b2a853a31d0ce0156b2#subdirectory=packages/check-docs" check-docs --root .
+        run: uv tool run --isolated --from "git+https://github.com/tommystandards/documentation.git@418276d1b88444154b52f43671e7b8e32bb00a45#subdirectory=packages/check-docs" check-docs --root .
