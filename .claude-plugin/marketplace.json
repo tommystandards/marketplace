@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "4f9fb6db2dc4ab989e4224821165b0198871e4c1"
+        "sha": "0cf7861fcbc0c28b389b48c607cd193c6984cad6"
       },
       "dependencies": [
         "design"
@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "3831aa20f9ff81c9f708ebd0146ba3d9c7230cad"
+        "sha": "9930952155840305fcb52b998c3e9c4906a7ad8e"
       }
     },
     {
