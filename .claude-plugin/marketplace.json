@@ -20,7 +20,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/bash.git",
         "path": "plugins/bash",
-        "sha": "8baf87d02b96886d60d7a5496c0b5b67498ca68e"
+        "sha": "5f28691c943cd5afba65fb93de41b1fdba323769"
       }
     },
     {
@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "7bb9d635d77fa04a79f2a433715e77d5e99e777e"
+        "sha": "3277ff71552a50f6b49a23f105a276c6bb4dd405"
       }
     },
     {
