@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "f573ddad2ce5ef831a319e30261dbed0a13983b5"
+        "sha": "605aaf463cac04c220fe754d618ab1cffe4b59a6"
       }
     },
     {
@@ -20,7 +20,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/bash.git",
         "path": "plugins/bash",
-        "sha": "9fb221c961bad092bbc39f51404788e65afa908a"
+        "sha": "ab748a586a4e9dda74d93c4a53387c032d0b62f5"
       }
     },
     {
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "088f91e564e9873205ed6807d668070926b6b3ec"
+        "sha": "26de59873b301be9725b060fa093f4c2201f5efc"
       },
       "dependencies": [
         "design"
@@ -68,7 +68,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github",
-        "sha": "4aedcf23322cbf59a77affc3994f2d3a74c83c66"
+        "sha": "97801f1db1a7f91323a3a3e34e62f64575580fe4"
       }
     },
     {
@@ -77,7 +77,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/github.git",
         "path": "plugins/github-actions",
-        "sha": "4aedcf23322cbf59a77affc3994f2d3a74c83c66"
+        "sha": "97801f1db1a7f91323a3a3e34e62f64575580fe4"
       }
     },
     {
@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "9471a6058ee2d86f5afbffbfed68bd80076fc754"
+        "sha": "948f39c11a49890f492da7ad2bb871a3e389df07"
       }
     },
     {
@@ -95,7 +95,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "f19d7ec44808889468434ba02edb16b1531983ba"
+        "sha": "c53c319cecff47ba148154e038776439cba63469"
       }
     },
     {
@@ -113,7 +113,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/work.git",
         "path": "plugins/work",
-        "sha": "1c17d3353b5f1bcea30f6438ecbddde95ca817d3"
+        "sha": "f2bb0e9cb522b6c40e1c8851e8433761f33bcc70"
       }
     },
     {
@@ -212,7 +212,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "4f677776b72cb39c75ba7637138fcaf03cf90e66"
+        "sha": "4dc23fc6b76331454b4ea11a4948873fbc2f804c"
       }
     },
     {
@@ -221,7 +221,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tjentic/standards.git",
         "path": "plugins/tjentic",
-        "sha": "607eb5ef83f18653a3f9215918b458863fe76d0d"
+        "sha": "7a6239ee53ed83b94cadf562bc2d383521c131ea"
       },
       "dependencies": [
         "dev"
