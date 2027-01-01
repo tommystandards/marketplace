@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "01e974546c4939a7aecf5262dd2a46277a98756a"
+        "sha": "f573ddad2ce5ef831a319e30261dbed0a13983b5"
       }
     },
     {
@@ -20,7 +20,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/bash.git",
         "path": "plugins/bash",
-        "sha": "2c82e146945917b2f329c9997df7420942e2d326"
+        "sha": "9fb221c961bad092bbc39f51404788e65afa908a"
       }
     },
     {
@@ -38,7 +38,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/dev.git",
         "path": "plugins/dev",
-        "sha": "29f87b3c83b4a44c4a73e8c7013e5f58c8613309"
+        "sha": "088f91e564e9873205ed6807d668070926b6b3ec"
       },
       "dependencies": [
         "design"
@@ -50,7 +50,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/design.git",
         "path": "plugins/design",
-        "sha": "db65acbeaca14c45a7ad1beeb5034796286773b0"
+        "sha": "42b0fd38ac600c982807370ce4d53d45d2ab9c70"
       }
     },
     {
@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "19c6462463e98a5e38f7e94278c713af9f7c4284"
+        "sha": "9471a6058ee2d86f5afbffbfed68bd80076fc754"
       }
     },
     {
@@ -95,7 +95,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "a93ecdbb7e53a95b1b8a42789613ec27d2849af5"
+        "sha": "f19d7ec44808889468434ba02edb16b1531983ba"
       }
     },
     {
@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/python.git",
         "path": "plugins/python",
-        "sha": "69d19b9959521aa20519a09b83f500859c1a2fd7"
+        "sha": "7e4f5d91e4c34d839d2af081c6f060c50a478f71"
       }
     },
     {
@@ -131,7 +131,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/rust",
-        "sha": "36efbac6c44ed165fd86f8c24714271f43814cb7"
+        "sha": "bd106be7fa25b1ab0e1b3b416d88c095626d5b06"
       }
     },
     {
@@ -140,7 +140,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/diesel",
-        "sha": "36efbac6c44ed165fd86f8c24714271f43814cb7"
+        "sha": "bd106be7fa25b1ab0e1b3b416d88c095626d5b06"
       },
       "dependencies": [
         "rust"
@@ -152,7 +152,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/seaorm",
-        "sha": "36efbac6c44ed165fd86f8c24714271f43814cb7"
+        "sha": "bd106be7fa25b1ab0e1b3b416d88c095626d5b06"
       },
       "dependencies": [
         "rust"
@@ -164,7 +164,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/rust.git",
         "path": "plugins/sqlx",
-        "sha": "36efbac6c44ed165fd86f8c24714271f43814cb7"
+        "sha": "bd106be7fa25b1ab0e1b3b416d88c095626d5b06"
       },
       "dependencies": [
         "rust"
