@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/agent.git",
         "path": "plugins/agent",
-        "sha": "de1dec2b5bfafb265abdb426a5940ff707e40200"
+        "sha": "a2c85febb90bcde270f56822b38b302d17f9e46c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -178,7 +178,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/python.git",
         "path": "plugins/python",
-        "sha": "867d94622f8659358a41eff003f2aeaa5442441d"
+        "sha": "7345a94d303a6547d02cc06cf47e9e910b737cb0"
       },
       "policy": {
         "installation": "AVAILABLE",
