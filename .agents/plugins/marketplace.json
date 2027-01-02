@@ -122,7 +122,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/documentation.git",
         "path": "plugins/documentation",
-        "sha": "a9a71678d172caeb3ed5cd636d19dd6f03c893d0"
+        "sha": "98011a77d34e026f7c91410051a77608fd7712c5"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -136,7 +136,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/learning.git",
         "path": "plugins/learning",
-        "sha": "d64aab1d5045883df88cfb969470f7a47e5c2333"
+        "sha": "46904c30523de1b310f023c3e5c1358eb69d01c8"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -290,7 +290,7 @@
         "source": "git-subdir",
         "url": "https://github.com/tommystandards/plugin-template.git",
         "path": "plugins/template",
-        "sha": "47f051f8e1125a18e4f5c2006241aabd7d6764dd"
+        "sha": "3706124a6efd6d28668a4d10470093fddfb2c865"
       },
       "policy": {
         "installation": "AVAILABLE",
